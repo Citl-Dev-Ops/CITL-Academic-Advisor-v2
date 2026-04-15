@@ -1,7 +1,7 @@
 # CITL Academic Advisor v2.0
 
 > **Lead Developer:** Wahaj Al Obid
-> **Project Lead:** Doc McDowell — CITL, Renton Technical College
+> **Lead Developer:** Wahaj Al Obid | **Project Lead:** Doc McDowell — CITL AI and Systems Architect
 
 AI-powered degree pathway advisor and course planner for RTC students. Combines a React/TypeScript frontend with a local Python API server and an Ollama LLM backend to deliver personalized academic guidance — fully offline, campus-deployable.
 
@@ -59,11 +59,15 @@ Requires [Ollama](https://ollama.ai) running locally with at least one model pul
 
 | Name | Role |
 |------|------|
+| **Abdo Mohammed** | Lead Developer — Factbook AI Engine & RAG Systems |
 | **Wahaj Al Obid** | Lead Developer — Academic Advisor v2.0 |
-| **Doc McDowell** | Project Lead, CITL Director of Instructional Technology |
-| **Abdo Mohammed** | AI Engine Consultant |
-| **Jerome Anti Porta** | Developer — UI/UX Integration |
-| **Jonathan Reed** | Developer — API & Data Layer |
+| **Doc McDowell** | Project Lead, CITL AI and Systems Architect |
+| **Jerome Anti Porta** | Developer — UI/UX, App Integration |
+| **Jonathan Reed** | Developer — LLMOps & Model Management |
+| **Peter Anderson** | Developer — AV/IT Operations & Network Tools |
+| **Will Cram** | Developer — E-Learning Administrator and Software Architect |
+| **William Grainger** | Developer — Technical Writing & Documentation Tools |
+| **Mason Jones** | Developer — Staff Toolkit & Field Apps |
 
 > Renton Technical College — Center for Instructional Technology & Learning (CITL)
 > Department of IT & Cybersecurity Workforce Development
