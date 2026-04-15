@@ -1,0 +1,1851 @@
+{
+  "file": "RTC-Class-Schedule-Spring-2021.pdf",
+  "pages_total": 95,
+  "pages_with_text": 95,
+  "hits": [
+    {
+      "page": 1,
+      "course": "ACCT124"
+    },
+    {
+      "page": 1,
+      "course": "ACCT275"
+    },
+    {
+      "page": 1,
+      "course": "ACCT179"
+    },
+    {
+      "page": 2,
+      "course": "IPT102"
+    },
+    {
+      "page": 2,
+      "course": "IPT105"
+    },
+    {
+      "page": 2,
+      "course": "IPT220"
+    },
+    {
+      "page": 3,
+      "course": "IPT221"
+    },
+    {
+      "page": 3,
+      "course": "IPT222"
+    },
+    {
+      "page": 3,
+      "course": "ANES102"
+    },
+    {
+      "page": 3,
+      "course": "ANES103"
+    },
+    {
+      "page": 4,
+      "course": "ANES105"
+    },
+    {
+      "page": 4,
+      "course": "ANES107"
+    },
+    {
+      "page": 4,
+      "course": "ANES112"
+    },
+    {
+      "page": 5,
+      "course": "ANES191"
+    },
+    {
+      "page": 5,
+      "course": "ANES192"
+    },
+    {
+      "page": 6,
+      "course": "AMATH175"
+    },
+    {
+      "page": 7,
+      "course": "MTEC161"
+    },
+    {
+      "page": 8,
+      "course": "AMATH190"
+    },
+    {
+      "page": 8,
+      "course": "AMATH193"
+    },
+    {
+      "page": 8,
+      "course": "AMATH190"
+    },
+    {
+      "page": 9,
+      "course": "AMATH195"
+    },
+    {
+      "page": 9,
+      "course": "MATH085"
+    },
+    {
+      "page": 9,
+      "course": "AMATH185"
+    },
+    {
+      "page": 9,
+      "course": "FAS120"
+    },
+    {
+      "page": 9,
+      "course": "FAS193"
+    },
+    {
+      "page": 9,
+      "course": "FAS223"
+    },
+    {
+      "page": 10,
+      "course": "FAS296"
+    },
+    {
+      "page": 10,
+      "course": "ABDY101"
+    },
+    {
+      "page": 10,
+      "course": "ABDY123"
+    },
+    {
+      "page": 10,
+      "course": "ABDY128"
+    },
+    {
+      "page": 10,
+      "course": "AUTC101"
+    },
+    {
+      "page": 11,
+      "course": "AUTC112"
+    },
+    {
+      "page": 11,
+      "course": "AUTC101"
+    },
+    {
+      "page": 11,
+      "course": "AUTC117"
+    },
+    {
+      "page": 11,
+      "course": "AUTC101"
+    },
+    {
+      "page": 11,
+      "course": "AUTC112"
+    },
+    {
+      "page": 11,
+      "course": "AUTC118"
+    },
+    {
+      "page": 11,
+      "course": "AUTC101"
+    },
+    {
+      "page": 11,
+      "course": "AUTC112"
+    },
+    {
+      "page": 11,
+      "course": "AUTC117"
+    },
+    {
+      "page": 11,
+      "course": "AUTC132"
+    },
+    {
+      "page": 12,
+      "course": "AUTC101"
+    },
+    {
+      "page": 12,
+      "course": "AUTC112"
+    },
+    {
+      "page": 12,
+      "course": "AUTC117"
+    },
+    {
+      "page": 12,
+      "course": "AUTC171"
+    },
+    {
+      "page": 12,
+      "course": "AUTC180"
+    },
+    {
+      "page": 12,
+      "course": "AUTC204"
+    },
+    {
+      "page": 12,
+      "course": "AUTC101"
+    },
+    {
+      "page": 12,
+      "course": "AUTC112"
+    },
+    {
+      "page": 12,
+      "course": "AUTC117"
+    },
+    {
+      "page": 12,
+      "course": "AUTC216"
+    },
+    {
+      "page": 12,
+      "course": "AUTC101"
+    },
+    {
+      "page": 12,
+      "course": "AUTC112"
+    },
+    {
+      "page": 12,
+      "course": "AUTC117"
+    },
+    {
+      "page": 13,
+      "course": "AUTC228"
+    },
+    {
+      "page": 13,
+      "course": "AUTC101"
+    },
+    {
+      "page": 13,
+      "course": "AUTC112"
+    },
+    {
+      "page": 13,
+      "course": "AUTC117"
+    },
+    {
+      "page": 13,
+      "course": "AUTC233"
+    },
+    {
+      "page": 13,
+      "course": "AUTC101"
+    },
+    {
+      "page": 13,
+      "course": "AUTC112"
+    },
+    {
+      "page": 13,
+      "course": "AUTC117"
+    },
+    {
+      "page": 13,
+      "course": "AVIA101"
+    },
+    {
+      "page": 13,
+      "course": "BIR125"
+    },
+    {
+      "page": 14,
+      "course": "BIR124"
+    },
+    {
+      "page": 14,
+      "course": "BIR134"
+    },
+    {
+      "page": 14,
+      "course": "BIR130"
+    },
+    {
+      "page": 14,
+      "course": "BIR126"
+    },
+    {
+      "page": 14,
+      "course": "BIR136"
+    },
+    {
+      "page": 14,
+      "course": "BIR130"
+    },
+    {
+      "page": 14,
+      "course": "BIR138"
+    },
+    {
+      "page": 14,
+      "course": "BIR138"
+    },
+    {
+      "page": 14,
+      "course": "BIR136"
+    },
+    {
+      "page": 14,
+      "course": "BIR150"
+    },
+    {
+      "page": 15,
+      "course": "BIR173"
+    },
+    {
+      "page": 15,
+      "course": "BIR188"
+    },
+    {
+      "page": 15,
+      "course": "BIOL105"
+    },
+    {
+      "page": 17,
+      "course": "BLRS110"
+    },
+    {
+      "page": 17,
+      "course": "BLRS111"
+    },
+    {
+      "page": 17,
+      "course": "BLRS210"
+    },
+    {
+      "page": 17,
+      "course": "BUS125"
+    },
+    {
+      "page": 18,
+      "course": "BUS135"
+    },
+    {
+      "page": 18,
+      "course": "BUS240"
+    },
+    {
+      "page": 18,
+      "course": "BUS280"
+    },
+    {
+      "page": 18,
+      "course": "CST191"
+    },
+    {
+      "page": 18,
+      "course": "CST192"
+    },
+    {
+      "page": 19,
+      "course": "MATH095"
+    },
+    {
+      "page": 19,
+      "course": "MATH085"
+    },
+    {
+      "page": 19,
+      "course": "MATH092"
+    },
+    {
+      "page": 19,
+      "course": "AMATH185"
+    },
+    {
+      "page": 19,
+      "course": "AMATH190"
+    },
+    {
+      "page": 19,
+      "course": "AMATH175"
+    },
+    {
+      "page": 19,
+      "course": "COL101"
+    },
+    {
+      "page": 20,
+      "course": "ENGCBE101"
+    },
+    {
+      "page": 20,
+      "course": "ENGCBE102"
+    },
+    {
+      "page": 20,
+      "course": "ENGCBE105"
+    },
+    {
+      "page": 21,
+      "course": "ENGCBE106"
+    },
+    {
+      "page": 21,
+      "course": "CBE105"
+    },
+    {
+      "page": 21,
+      "course": "ENGCBE207"
+    },
+    {
+      "page": 21,
+      "course": "ENGCBE215"
+    },
+    {
+      "page": 22,
+      "course": "COMP100"
+    },
+    {
+      "page": 23,
+      "course": "ARCCNA421"
+    },
+    {
+      "page": 23,
+      "course": "ARCCNA440"
+    },
+    {
+      "page": 23,
+      "course": "CNA340"
+    },
+    {
+      "page": 23,
+      "course": "ENGCNE310"
+    },
+    {
+      "page": 23,
+      "course": "CNE310"
+    },
+    {
+      "page": 23,
+      "course": "ENGCNE330"
+    },
+    {
+      "page": 24,
+      "course": "TECCNT156"
+    },
+    {
+      "page": 24,
+      "course": "TECCNT160"
+    },
+    {
+      "page": 24,
+      "course": "CNT156"
+    },
+    {
+      "page": 24,
+      "course": "CNT156"
+    },
+    {
+      "page": 24,
+      "course": "TECCNT240"
+    },
+    {
+      "page": 25,
+      "course": "TECCNT250"
+    },
+    {
+      "page": 25,
+      "course": "TECCNT254"
+    },
+    {
+      "page": 25,
+      "course": "TECCNT256"
+    },
+    {
+      "page": 25,
+      "course": "TECCNT259"
+    },
+    {
+      "page": 25,
+      "course": "EDU201"
+    },
+    {
+      "page": 26,
+      "course": "TECCNT263"
+    },
+    {
+      "page": 26,
+      "course": "TECCNT290"
+    },
+    {
+      "page": 26,
+      "course": "TECCNT294"
+    },
+    {
+      "page": 26,
+      "course": "CSI120"
+    },
+    {
+      "page": 27,
+      "course": "CSI122"
+    },
+    {
+      "page": 27,
+      "course": "CSI120"
+    },
+    {
+      "page": 27,
+      "course": "CSI124"
+    },
+    {
+      "page": 27,
+      "course": "CSI122"
+    },
+    {
+      "page": 27,
+      "course": "CSI130"
+    },
+    {
+      "page": 27,
+      "course": "CSI140"
+    },
+    {
+      "page": 27,
+      "course": "CSI226"
+    },
+    {
+      "page": 27,
+      "course": "CSI124"
+    },
+    {
+      "page": 28,
+      "course": "CSI234"
+    },
+    {
+      "page": 28,
+      "course": "CSI130"
+    },
+    {
+      "page": 28,
+      "course": "CSI242"
+    },
+    {
+      "page": 28,
+      "course": "CSI140"
+    },
+    {
+      "page": 28,
+      "course": "CSI250"
+    },
+    {
+      "page": 28,
+      "course": "CSI242"
+    },
+    {
+      "page": 28,
+      "course": "CSI260"
+    },
+    {
+      "page": 28,
+      "course": "CSI226"
+    },
+    {
+      "page": 29,
+      "course": "CSI293"
+    },
+    {
+      "page": 29,
+      "course": "CSI294"
+    },
+    {
+      "page": 29,
+      "course": "CSI350"
+    },
+    {
+      "page": 29,
+      "course": "CSI340"
+    },
+    {
+      "page": 29,
+      "course": "CSI360"
+    },
+    {
+      "page": 29,
+      "course": "CSI340"
+    },
+    {
+      "page": 30,
+      "course": "CSI492"
+    },
+    {
+      "page": 30,
+      "course": "CSI460"
+    },
+    {
+      "page": 30,
+      "course": "CSI470"
+    },
+    {
+      "page": 30,
+      "course": "CSI475"
+    },
+    {
+      "page": 30,
+      "course": "CSI499"
+    },
+    {
+      "page": 30,
+      "course": "CSI460"
+    },
+    {
+      "page": 30,
+      "course": "CSI483"
+    },
+    {
+      "page": 30,
+      "course": "CONST103"
+    },
+    {
+      "page": 30,
+      "course": "CONST152"
+    },
+    {
+      "page": 30,
+      "course": "CONST150"
+    },
+    {
+      "page": 30,
+      "course": "CONST185"
+    },
+    {
+      "page": 31,
+      "course": "CONST251"
+    },
+    {
+      "page": 31,
+      "course": "CONST140"
+    },
+    {
+      "page": 31,
+      "course": "CONST250"
+    },
+    {
+      "page": 31,
+      "course": "CONST260"
+    },
+    {
+      "page": 31,
+      "course": "CONST101"
+    },
+    {
+      "page": 31,
+      "course": "CONST140"
+    },
+    {
+      "page": 31,
+      "course": "CONST160"
+    },
+    {
+      "page": 31,
+      "course": "CONST183"
+    },
+    {
+      "page": 31,
+      "course": "CONST202"
+    },
+    {
+      "page": 31,
+      "course": "CONST230"
+    },
+    {
+      "page": 31,
+      "course": "CONST270"
+    },
+    {
+      "page": 31,
+      "course": "CONST280"
+    },
+    {
+      "page": 31,
+      "course": "CONST261"
+    },
+    {
+      "page": 31,
+      "course": "CONST265"
+    },
+    {
+      "page": 32,
+      "course": "CONST266"
+    },
+    {
+      "page": 32,
+      "course": "CONST103"
+    },
+    {
+      "page": 32,
+      "course": "CONST267"
+    },
+    {
+      "page": 32,
+      "course": "CONST266"
+    },
+    {
+      "page": 32,
+      "course": "CONST270"
+    },
+    {
+      "page": 32,
+      "course": "MATH075"
+    },
+    {
+      "page": 32,
+      "course": "AMATH175"
+    },
+    {
+      "page": 32,
+      "course": "CUL103"
+    },
+    {
+      "page": 33,
+      "course": "CUL105"
+    },
+    {
+      "page": 33,
+      "course": "CUL107"
+    },
+    {
+      "page": 33,
+      "course": "CUL108"
+    },
+    {
+      "page": 33,
+      "course": "CUL109"
+    },
+    {
+      "page": 34,
+      "course": "CUL110"
+    },
+    {
+      "page": 34,
+      "course": "CUL111"
+    },
+    {
+      "page": 34,
+      "course": "CUL112"
+    },
+    {
+      "page": 34,
+      "course": "CUL113"
+    },
+    {
+      "page": 35,
+      "course": "CUL114"
+    },
+    {
+      "page": 35,
+      "course": "CUL115"
+    },
+    {
+      "page": 35,
+      "course": "CUL116"
+    },
+    {
+      "page": 35,
+      "course": "CUL117"
+    },
+    {
+      "page": 35,
+      "course": "CUL118"
+    },
+    {
+      "page": 36,
+      "course": "CUL119"
+    },
+    {
+      "page": 36,
+      "course": "CUL120"
+    },
+    {
+      "page": 36,
+      "course": "CUL121"
+    },
+    {
+      "page": 36,
+      "course": "CUL122"
+    },
+    {
+      "page": 37,
+      "course": "CUL123"
+    },
+    {
+      "page": 37,
+      "course": "CUL124"
+    },
+    {
+      "page": 37,
+      "course": "CUL125"
+    },
+    {
+      "page": 37,
+      "course": "CUL126"
+    },
+    {
+      "page": 38,
+      "course": "CUL127"
+    },
+    {
+      "page": 38,
+      "course": "CUL128"
+    },
+    {
+      "page": 38,
+      "course": "CUL129"
+    },
+    {
+      "page": 38,
+      "course": "CUL130"
+    },
+    {
+      "page": 39,
+      "course": "CUL180"
+    },
+    {
+      "page": 39,
+      "course": "CUL190"
+    },
+    {
+      "page": 39,
+      "course": "DENT103"
+    },
+    {
+      "page": 39,
+      "course": "DENT102"
+    },
+    {
+      "page": 39,
+      "course": "DENT112"
+    },
+    {
+      "page": 39,
+      "course": "DENT105"
+    },
+    {
+      "page": 40,
+      "course": "DENT112"
+    },
+    {
+      "page": 40,
+      "course": "DENT102"
+    },
+    {
+      "page": 40,
+      "course": "DENT113"
+    },
+    {
+      "page": 40,
+      "course": "DENT103"
+    },
+    {
+      "page": 40,
+      "course": "ARRB101"
+    },
+    {
+      "page": 40,
+      "course": "DENT114"
+    },
+    {
+      "page": 40,
+      "course": "DENT104"
+    },
+    {
+      "page": 40,
+      "course": "DENT134"
+    },
+    {
+      "page": 40,
+      "course": "DENT138"
+    },
+    {
+      "page": 41,
+      "course": "DENT145"
+    },
+    {
+      "page": 41,
+      "course": "DENT151"
+    },
+    {
+      "page": 41,
+      "course": "DENT154"
+    },
+    {
+      "page": 41,
+      "course": "DENT153"
+    },
+    {
+      "page": 41,
+      "course": "DENT155"
+    },
+    {
+      "page": 42,
+      "course": "DENT154"
+    },
+    {
+      "page": 42,
+      "course": "DENT191"
+    },
+    {
+      "page": 42,
+      "course": "DENT192"
+    },
+    {
+      "page": 42,
+      "course": "DENT113"
+    },
+    {
+      "page": 42,
+      "course": "ELEA104"
+    },
+    {
+      "page": 42,
+      "course": "ELEA105"
+    },
+    {
+      "page": 43,
+      "course": "ELEA111"
+    },
+    {
+      "page": 43,
+      "course": "ELEA112"
+    },
+    {
+      "page": 43,
+      "course": "EDECC120"
+    },
+    {
+      "page": 43,
+      "course": "EDECC185"
+    },
+    {
+      "page": 44,
+      "course": "EDECC192"
+    },
+    {
+      "page": 44,
+      "course": "EDECC193"
+    },
+    {
+      "page": 44,
+      "course": "EDECC202"
+    },
+    {
+      "page": 44,
+      "course": "EDECC250"
+    },
+    {
+      "page": 45,
+      "course": "EDECC290"
+    },
+    {
+      "page": 46,
+      "course": "ELECS115"
+    },
+    {
+      "page": 47,
+      "course": "ELECS116"
+    },
+    {
+      "page": 47,
+      "course": "ELECS115"
+    },
+    {
+      "page": 47,
+      "course": "DFT101"
+    },
+    {
+      "page": 47,
+      "course": "DFT113"
+    },
+    {
+      "page": 47,
+      "course": "DFT115"
+    },
+    {
+      "page": 47,
+      "course": "DFT117"
+    },
+    {
+      "page": 47,
+      "course": "DFT122"
+    },
+    {
+      "page": 48,
+      "course": "DFT113"
+    },
+    {
+      "page": 48,
+      "course": "DFTS112"
+    },
+    {
+      "page": 48,
+      "course": "DFT124"
+    },
+    {
+      "page": 48,
+      "course": "DFT128"
+    },
+    {
+      "page": 48,
+      "course": "DFT113"
+    },
+    {
+      "page": 48,
+      "course": "DFT154"
+    },
+    {
+      "page": 48,
+      "course": "DFT185"
+    },
+    {
+      "page": 49,
+      "course": "DFT206"
+    },
+    {
+      "page": 49,
+      "course": "DFT106"
+    },
+    {
+      "page": 49,
+      "course": "DFT213"
+    },
+    {
+      "page": 49,
+      "course": "DFT215"
+    },
+    {
+      "page": 49,
+      "course": "DFT295"
+    },
+    {
+      "page": 49,
+      "course": "DFT106"
+    },
+    {
+      "page": 49,
+      "course": "DFT117"
+    },
+    {
+      "page": 49,
+      "course": "ENGL085"
+    },
+    {
+      "page": 50,
+      "course": "COMP100"
+    },
+    {
+      "page": 51,
+      "course": "HIST110"
+    },
+    {
+      "page": 51,
+      "course": "INDS101"
+    },
+    {
+      "page": 52,
+      "course": "LGL105"
+    },
+    {
+      "page": 52,
+      "course": "LGL113"
+    },
+    {
+      "page": 52,
+      "course": "LGL127"
+    },
+    {
+      "page": 52,
+      "course": "LGL128"
+    },
+    {
+      "page": 52,
+      "course": "LGL199"
+    },
+    {
+      "page": 53,
+      "course": "MTEC100"
+    },
+    {
+      "page": 53,
+      "course": "MTEC101"
+    },
+    {
+      "page": 53,
+      "course": "MTEC121"
+    },
+    {
+      "page": 53,
+      "course": "MTEC100"
+    },
+    {
+      "page": 53,
+      "course": "MTEC103"
+    },
+    {
+      "page": 53,
+      "course": "MTEC101"
+    },
+    {
+      "page": 53,
+      "course": "MTEC105"
+    },
+    {
+      "page": 53,
+      "course": "MTEC101"
+    },
+    {
+      "page": 53,
+      "course": "MTEC103"
+    },
+    {
+      "page": 54,
+      "course": "MTEC111"
+    },
+    {
+      "page": 54,
+      "course": "MTEC113"
+    },
+    {
+      "page": 54,
+      "course": "MTEC111"
+    },
+    {
+      "page": 54,
+      "course": "MTEC121"
+    },
+    {
+      "page": 54,
+      "course": "MTEC100"
+    },
+    {
+      "page": 54,
+      "course": "MTEC140"
+    },
+    {
+      "page": 54,
+      "course": "MTEC141"
+    },
+    {
+      "page": 54,
+      "course": "MTEC140"
+    },
+    {
+      "page": 55,
+      "course": "MTEC161"
+    },
+    {
+      "page": 55,
+      "course": "MTEC171"
+    },
+    {
+      "page": 55,
+      "course": "MTEC172"
+    },
+    {
+      "page": 55,
+      "course": "MTEC171"
+    },
+    {
+      "page": 55,
+      "course": "MTEC173"
+    },
+    {
+      "page": 55,
+      "course": "MTEC172"
+    },
+    {
+      "page": 56,
+      "course": "MTEC185"
+    },
+    {
+      "page": 56,
+      "course": "MTEC231"
+    },
+    {
+      "page": 56,
+      "course": "MTEC232"
+    },
+    {
+      "page": 56,
+      "course": "MTEC236"
+    },
+    {
+      "page": 56,
+      "course": "MTEC121"
+    },
+    {
+      "page": 56,
+      "course": "MTEC231"
+    },
+    {
+      "page": 56,
+      "course": "MTEC232"
+    },
+    {
+      "page": 56,
+      "course": "MTECS182"
+    },
+    {
+      "page": 56,
+      "course": "MART237"
+    },
+    {
+      "page": 57,
+      "course": "MART238"
+    },
+    {
+      "page": 57,
+      "course": "MART245"
+    },
+    {
+      "page": 57,
+      "course": "MART251"
+    },
+    {
+      "page": 57,
+      "course": "MART252"
+    },
+    {
+      "page": 58,
+      "course": "MAST124"
+    },
+    {
+      "page": 58,
+      "course": "MAST126"
+    },
+    {
+      "page": 58,
+      "course": "MAST127"
+    },
+    {
+      "page": 58,
+      "course": "MAST151"
+    },
+    {
+      "page": 58,
+      "course": "MAST174"
+    },
+    {
+      "page": 59,
+      "course": "WAC296"
+    },
+    {
+      "page": 59,
+      "course": "MAST207"
+    },
+    {
+      "page": 59,
+      "course": "MAST209"
+    },
+    {
+      "page": 59,
+      "course": "MATH092"
+    },
+    {
+      "page": 59,
+      "course": "MATH092"
+    },
+    {
+      "page": 59,
+      "course": "MATH136"
+    },
+    {
+      "page": 59,
+      "course": "MATH095"
+    },
+    {
+      "page": 60,
+      "course": "MATH085"
+    },
+    {
+      "page": 60,
+      "course": "AMATH185"
+    },
+    {
+      "page": 60,
+      "course": "MATH095"
+    },
+    {
+      "page": 60,
+      "course": "AMATH190"
+    },
+    {
+      "page": 60,
+      "course": "AMATH195"
+    },
+    {
+      "page": 60,
+      "course": "MATH095"
+    },
+    {
+      "page": 60,
+      "course": "AMATH193"
+    },
+    {
+      "page": 60,
+      "course": "AMATH195"
+    },
+    {
+      "page": 61,
+      "course": "MATH095"
+    },
+    {
+      "page": 61,
+      "course": "AMATH190"
+    },
+    {
+      "page": 61,
+      "course": "AMATH195"
+    },
+    {
+      "page": 62,
+      "course": "MEC102"
+    },
+    {
+      "page": 62,
+      "course": "MEC103"
+    },
+    {
+      "page": 62,
+      "course": "MEC111"
+    },
+    {
+      "page": 63,
+      "course": "MEC201"
+    },
+    {
+      "page": 63,
+      "course": "MEC203"
+    },
+    {
+      "page": 63,
+      "course": "MEDA102"
+    },
+    {
+      "page": 63,
+      "course": "ARRB202"
+    },
+    {
+      "page": 63,
+      "course": "MEDA108"
+    },
+    {
+      "page": 63,
+      "course": "MEDA108"
+    },
+    {
+      "page": 64,
+      "course": "MEDA109"
+    },
+    {
+      "page": 64,
+      "course": "MEDA109"
+    },
+    {
+      "page": 64,
+      "course": "MEDA121"
+    },
+    {
+      "page": 64,
+      "course": "MEDA122"
+    },
+    {
+      "page": 65,
+      "course": "MEDA126"
+    },
+    {
+      "page": 65,
+      "course": "MEDA127"
+    },
+    {
+      "page": 65,
+      "course": "MEDA132"
+    },
+    {
+      "page": 65,
+      "course": "MEDA133"
+    },
+    {
+      "page": 66,
+      "course": "MEDA150"
+    },
+    {
+      "page": 66,
+      "course": "MAP115"
+    },
+    {
+      "page": 66,
+      "course": "MAP114"
+    },
+    {
+      "page": 66,
+      "course": "MAP123"
+    },
+    {
+      "page": 66,
+      "course": "MAP147"
+    },
+    {
+      "page": 66,
+      "course": "MAP190"
+    },
+    {
+      "page": 67,
+      "course": "MAP201"
+    },
+    {
+      "page": 67,
+      "course": "MAP211"
+    },
+    {
+      "page": 67,
+      "course": "MAP285"
+    },
+    {
+      "page": 67,
+      "course": "MAP289"
+    },
+    {
+      "page": 67,
+      "course": "MAP291"
+    },
+    {
+      "page": 68,
+      "course": "MAP293"
+    },
+    {
+      "page": 68,
+      "course": "HLTH100"
+    },
+    {
+      "page": 68,
+      "course": "NA101"
+    },
+    {
+      "page": 69,
+      "course": "NA103"
+    },
+    {
+      "page": 69,
+      "course": "NA105"
+    },
+    {
+      "page": 69,
+      "course": "NA131"
+    },
+    {
+      "page": 70,
+      "course": "ASST095"
+    },
+    {
+      "page": 70,
+      "course": "ASST110"
+    },
+    {
+      "page": 70,
+      "course": "ASST120"
+    },
+    {
+      "page": 70,
+      "course": "ASST144"
+    },
+    {
+      "page": 71,
+      "course": "ASST181"
+    },
+    {
+      "page": 71,
+      "course": "PHAR104"
+    },
+    {
+      "page": 71,
+      "course": "PHAR136"
+    },
+    {
+      "page": 71,
+      "course": "PHAR137"
+    },
+    {
+      "page": 72,
+      "course": "PHAR180"
+    },
+    {
+      "page": 72,
+      "course": "PHLEB101"
+    },
+    {
+      "page": 72,
+      "course": "PHLEB102"
+    },
+    {
+      "page": 72,
+      "course": "PHLEB101"
+    },
+    {
+      "page": 72,
+      "course": "PHLEB101"
+    },
+    {
+      "page": 72,
+      "course": "PHLEB102"
+    },
+    {
+      "page": 72,
+      "course": "PHLEB103"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB104"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB191"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB101"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB102"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB103"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB101"
+    },
+    {
+      "page": 73,
+      "course": "PHLEB102"
+    },
+    {
+      "page": 73,
+      "course": "POLS150"
+    },
+    {
+      "page": 74,
+      "course": "BAK101"
+    },
+    {
+      "page": 74,
+      "course": "BAK102"
+    },
+    {
+      "page": 74,
+      "course": "BAK103"
+    },
+    {
+      "page": 74,
+      "course": "BAK104"
+    },
+    {
+      "page": 75,
+      "course": "BAK105"
+    },
+    {
+      "page": 75,
+      "course": "BAK106"
+    },
+    {
+      "page": 75,
+      "course": "BAK107"
+    },
+    {
+      "page": 75,
+      "course": "BAK108"
+    },
+    {
+      "page": 75,
+      "course": "BAK109"
+    },
+    {
+      "page": 76,
+      "course": "BAK110"
+    },
+    {
+      "page": 76,
+      "course": "BAK111"
+    },
+    {
+      "page": 76,
+      "course": "BAK112"
+    },
+    {
+      "page": 77,
+      "course": "BAK113"
+    },
+    {
+      "page": 77,
+      "course": "BAK114"
+    },
+    {
+      "page": 77,
+      "course": "BAK115"
+    },
+    {
+      "page": 77,
+      "course": "BAK116"
+    },
+    {
+      "page": 77,
+      "course": "BAK117"
+    },
+    {
+      "page": 78,
+      "course": "BAK118"
+    },
+    {
+      "page": 78,
+      "course": "BAK119"
+    },
+    {
+      "page": 78,
+      "course": "BAK120"
+    },
+    {
+      "page": 79,
+      "course": "PROP122"
+    },
+    {
+      "page": 79,
+      "course": "NURS103"
+    },
+    {
+      "page": 80,
+      "course": "NURS105"
+    },
+    {
+      "page": 80,
+      "course": "NURS107"
+    },
+    {
+      "page": 80,
+      "course": "NURS108"
+    },
+    {
+      "page": 80,
+      "course": "NURS109"
+    },
+    {
+      "page": 81,
+      "course": "NURS112"
+    },
+    {
+      "page": 81,
+      "course": "NURS114"
+    },
+    {
+      "page": 81,
+      "course": "NURS119"
+    },
+    {
+      "page": 82,
+      "course": "NURS195"
+    },
+    {
+      "page": 82,
+      "course": "NURS210"
+    },
+    {
+      "page": 82,
+      "course": "NURS281"
+    },
+    {
+      "page": 82,
+      "course": "NURS296"
+    },
+    {
+      "page": 83,
+      "course": "SURG101"
+    },
+    {
+      "page": 84,
+      "course": "SURG102"
+    },
+    {
+      "page": 84,
+      "course": "ARRB126"
+    },
+    {
+      "page": 84,
+      "course": "SURG103"
+    },
+    {
+      "page": 84,
+      "course": "SURG106"
+    },
+    {
+      "page": 85,
+      "course": "SURG109"
+    },
+    {
+      "page": 85,
+      "course": "SURG112"
+    },
+    {
+      "page": 85,
+      "course": "SURG132"
+    },
+    {
+      "page": 85,
+      "course": "SURG180"
+    },
+    {
+      "page": 85,
+      "course": "SURG194"
+    },
+    {
+      "page": 86,
+      "course": "SUR103"
+    },
+    {
+      "page": 86,
+      "course": "SUR164"
+    },
+    {
+      "page": 86,
+      "course": "SUR175"
+    },
+    {
+      "page": 86,
+      "course": "SUR248"
+    },
+    {
+      "page": 86,
+      "course": "SUR249"
+    },
+    {
+      "page": 87,
+      "course": "SUR256"
+    },
+    {
+      "page": 87,
+      "course": "SUR281"
+    },
+    {
+      "page": 87,
+      "course": "SURS110"
+    },
+    {
+      "page": 87,
+      "course": "VET105"
+    },
+    {
+      "page": 87,
+      "course": "VET100"
+    },
+    {
+      "page": 87,
+      "course": "VET104"
+    },
+    {
+      "page": 88,
+      "course": "VET181"
+    },
+    {
+      "page": 88,
+      "course": "WELD101"
+    },
+    {
+      "page": 88,
+      "course": "WELD102"
+    },
+    {
+      "page": 89,
+      "course": "WELD105"
+    },
+    {
+      "page": 89,
+      "course": "WELD106"
+    },
+    {
+      "page": 90,
+      "course": "WELD110"
+    },
+    {
+      "page": 90,
+      "course": "WELD111"
+    },
+    {
+      "page": 90,
+      "course": "WELD114"
+    },
+    {
+      "page": 91,
+      "course": "WELD115"
+    },
+    {
+      "page": 91,
+      "course": "WELD120"
+    },
+    {
+      "page": 92,
+      "course": "WELD136"
+    },
+    {
+      "page": 92,
+      "course": "WELD138"
+    },
+    {
+      "page": 92,
+      "course": "WELD140"
+    },
+    {
+      "page": 93,
+      "course": "WELD142"
+    },
+    {
+      "page": 93,
+      "course": "WELD143"
+    },
+    {
+      "page": 93,
+      "course": "WELD142"
+    },
+    {
+      "page": 93,
+      "course": "WELDS180"
+    },
+    {
+      "page": 94,
+      "course": "WELDS182"
+    },
+    {
+      "page": 94,
+      "course": "WELDS184"
+    },
+    {
+      "page": 94,
+      "course": "WELDS186"
+    },
+    {
+      "page": 94,
+      "course": "WTD109"
+    },
+    {
+      "page": 95,
+      "course": "WTD168"
+    },
+    {
+      "page": 95,
+      "course": "WTD175"
+    },
+    {
+      "page": 95,
+      "course": "WTD180"
+    }
+  ]
+}

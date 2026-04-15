@@ -1,0 +1,16 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+*.bak*
+dist/
+build/
+*.exe
+*.zip
+.env
+server.log
+data/private/
+private/
+snapshots/
+*.pdf
